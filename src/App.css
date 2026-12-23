@@ -1,0 +1,105 @@
+
+.app-layout {
+  display: flex;
+  min-height: 100vh;
+  background: var(--background);
+}
+
+.main-content {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.page-content {
+  flex: 1;
+  padding: 32px;
+}
+
+.welcome-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 32px;
+}
+
+.welcome-label {
+  color: var(--primary);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.welcome-section h2 {
+  margin: 8px 0;
+  color: var(--text);
+  font-size: 26px;
+}
+
+.welcome-description {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.content-placeholder {
+  min-height: 250px;
+  padding: 28px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.content-placeholder h3 {
+  margin-top: 0;
+  color: var(--text);
+}
+
+.content-placeholder p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    width: 72px;
+    min-width: 72px;
+    padding: 20px 8px;
+  }
+
+  .brand-text,
+  .workspace-label,
+  .workspace-selector,
+  .navigation-heading,
+  .navigation-item span,
+  .user-information {
+    display: none;
+  }
+
+  .navigation-item {
+    justify-content: center;
+    padding: 12px 8px;
+  }
+
+  .sidebar-brand {
+    justify-content: center;
+    padding: 0;
+  }
+
+  .sidebar-user {
+    justify-content: center;
+    padding-inline: 0;
+  }
+
+  .topbar {
+    padding: 0 16px;
+  }
+
+  .page-content {
+    padding: 20px 16px;
+  }
+
+  .welcome-section h2 {
+    font-size: 21px;
+  }
+}

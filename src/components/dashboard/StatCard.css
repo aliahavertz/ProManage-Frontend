@@ -1,0 +1,77 @@
+
+.stat-card {
+  padding: 22px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.06);
+}
+
+.stat-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.stat-card-title {
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.stat-card-icon {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+}
+
+.stat-card-icon.purple {
+  color: #7c3aed;
+  background: #ede9fe;
+}
+
+.stat-card-icon.blue {
+  color: #2563eb;
+  background: #dbeafe;
+}
+
+.stat-card-icon.green {
+  color: #059669;
+  background: #d1fae5;
+}
+
+.stat-card-icon.orange {
+  color: #ea580c;
+  background: #ffedd5;
+}
+
+.stat-card-value {
+  margin: 18px 0 10px;
+  color: var(--text);
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.stat-card-footer {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 11px;
+}
+
+.stat-card-change {
+  color: #059669;
+  font-weight: 700;
+}
+
+.stat-card-description {
+  color: var(--muted);
+}

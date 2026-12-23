@@ -1,0 +1,514 @@
+
+.reports-page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.reports-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.reports-heading h2 {
+  margin: 6px 0;
+  color: var(--text);
+  font-size: 24px;
+}
+
+.reports-heading p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.report-eyebrow {
+  color: var(--primary) !important;
+  font-size: 11px !important;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.report-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.report-actions select,
+.report-actions button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 0 13px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.report-actions select {
+  color: var(--text);
+  background: var(--surface);
+}
+
+.report-actions button {
+  color: #ffffff;
+  background: var(--primary);
+  border-color: var(--primary);
+  font-weight: 600;
+}
+
+.report-actions button:hover {
+  opacity: 0.9;
+}
+
+/* Summary cards */
+
+.report-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.report-stat-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.report-stat-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.report-stat-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+}
+
+.report-stat-icon.purple {
+  color: #6366f1;
+  background: #eef2ff;
+}
+
+.report-stat-icon.green {
+  color: #16a34a;
+  background: #dcfce7;
+}
+
+.report-stat-icon.blue {
+  color: #2563eb;
+  background: #dbeafe;
+}
+
+.report-stat-icon.orange {
+  color: #ea580c;
+  background: #ffedd5;
+}
+
+.report-trend {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.report-trend.positive {
+  color: #16a34a;
+}
+
+.report-trend.negative {
+  color: #dc2626;
+}
+
+.report-stat-card > span {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.report-stat-card > strong {
+  color: var(--text);
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.report-stat-card > p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+/* Main chart layout */
+
+.reports-chart-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(280px, 0.9fr);
+  gap: 18px;
+}
+
+.report-card {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  min-width: 0;
+  padding: 24px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.report-card-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.report-card-heading h3 {
+  margin: 0 0 6px;
+  color: var(--text);
+  font-size: 16px;
+}
+
+.report-card-heading p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.report-card-label {
+  padding: 7px 10px;
+  color: var(--primary);
+  background: var(--primary-light);
+  border-radius: 7px;
+  font-size: 10px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Project performance */
+
+.project-performance-list,
+.resource-performance-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.project-performance-item {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.project-performance-info,
+.resource-performance-info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.project-performance-info > div,
+.resource-performance-info > div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.project-performance-info strong,
+.resource-performance-info strong {
+  color: var(--text);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.project-performance-info span,
+.resource-performance-info span {
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.report-progress-track {
+  width: 100%;
+  height: 8px;
+  overflow: hidden;
+  background: var(--border);
+  border-radius: 20px;
+}
+
+.report-progress-fill,
+.resource-performance-fill {
+  height: 100%;
+  background: var(--primary);
+  border-radius: 20px;
+  transition: width 0.3s ease;
+}
+
+.report-project-status {
+  align-self: flex-start;
+  padding: 5px 8px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.status-on-track {
+  color: #15803d;
+  background: #dcfce7;
+}
+
+.status-at-risk {
+  color: #c2410c;
+  background: #ffedd5;
+}
+
+.status-delayed {
+  color: #b91c1c;
+  background: #fee2e2;
+}
+
+/* Task performance */
+
+.task-total {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 16px;
+  background: var(--background);
+  border-radius: 10px;
+}
+
+.task-total strong {
+  color: var(--text);
+  font-size: 30px;
+}
+
+.task-total span {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.task-distribution-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.task-distribution-item {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.task-distribution-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.task-distribution-heading strong {
+  color: var(--text);
+}
+
+.task-progress-fill {
+  height: 100%;
+  border-radius: 20px;
+}
+
+.task-completed {
+  background: #16a34a;
+}
+
+.task-in-progress {
+  background: #3b82f6;
+}
+
+.task-to-do {
+  background: #94a3b8;
+}
+
+.task-overdue {
+  background: #dc2626;
+}
+
+/* Budget performance */
+
+.budget-performance-card {
+  gap: 22px;
+}
+
+.budget-chart-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.budget-chart-legend span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.budget-chart-legend i {
+  width: 9px;
+  height: 9px;
+  border-radius: 3px;
+}
+
+.legend-budget {
+  background: #a5b4fc;
+}
+
+.legend-spent {
+  background: var(--primary);
+}
+
+.budget-chart {
+  display: flex;
+  align-items: stretch;
+  justify-content: space-around;
+  gap: 14px;
+  height: 210px;
+  padding: 12px 10px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.budget-chart-column {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+  min-width: 0;
+}
+
+.budget-chart-bars {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 5px;
+  width: 100%;
+  height: 100%;
+}
+
+.budget-chart-bar {
+  width: min(24px, 35%);
+  min-height: 2px;
+  border-radius: 5px 5px 0 0;
+}
+
+.budget-chart-bar.planned {
+  background: #a5b4fc;
+}
+
+.budget-chart-bar.spent {
+  background: var(--primary);
+}
+
+.budget-chart-column > span {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.budget-chart-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  padding-top: 8px;
+}
+
+.budget-chart-summary > div {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.budget-chart-summary span {
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.budget-chart-summary strong {
+  color: var(--text);
+  font-size: 13px;
+}
+
+/* Resource utilization */
+
+.resource-performance-item {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.resource-performance-fill {
+  background: #0d9488;
+}
+
+/* Responsive */
+
+@media (max-width: 1100px) {
+  .report-stat-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .reports-chart-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .reports-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .report-actions {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+
+  .budget-chart-summary {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .report-stat-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .report-card {
+    padding: 18px;
+  }
+
+  .report-card-heading {
+    flex-direction: column;
+  }
+
+  .budget-chart {
+    gap: 6px;
+  }
+}

@@ -1,0 +1,297 @@
+
+.milestone-gantt-section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 24px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.milestone-gantt-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.milestone-gantt-heading h3 {
+  margin: 0 0 6px;
+  color: var(--text);
+  font-size: 16px;
+}
+
+.milestone-gantt-heading p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.gantt-period {
+  padding: 7px 11px;
+  color: var(--primary);
+  background: var(--primary-light);
+  border-radius: 7px;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.gantt-legend {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.gantt-legend > span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.gantt-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.gantt-dot.completed {
+  background: #10b981;
+}
+
+.gantt-dot.in-progress {
+  background: #3b82f6;
+}
+
+.gantt-dot.upcoming {
+  background: #94a3b8;
+}
+
+.gantt-dot.overdue {
+  background: #ef4444;
+}
+
+.gantt-scroll {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.gantt-layout {
+  display: grid;
+  grid-template-columns: 220px minmax(600px, 1fr);
+  min-width: 820px;
+}
+
+.gantt-project-column {
+  border-right: 1px solid var(--border);
+}
+
+.gantt-column-heading,
+.gantt-month-header {
+  height: 42px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid var(--border);
+}
+
+.gantt-column-heading {
+  padding: 0 12px;
+  color: var(--muted);
+  background: var(--background);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.gantt-month-header {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  background: var(--background);
+}
+
+.gantt-month {
+  display: grid;
+  height: 100%;
+  place-items: center;
+  color: var(--muted);
+  border-right: 1px solid var(--border);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.gantt-project-name,
+.gantt-row {
+  height: 68px;
+  border-bottom: 1px solid var(--border);
+}
+
+.gantt-project-name {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  padding: 0 12px;
+}
+
+.gantt-project-name strong {
+  overflow: hidden;
+  color: var(--text);
+  font-size: 11px;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.gantt-project-name span {
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.gantt-row {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+}
+
+.gantt-month-grid {
+  height: 100%;
+  border-right: 1px solid var(--border);
+}
+
+.gantt-project-bar {
+  position: absolute;
+  top: 28px;
+  height: 12px;
+  border-radius: 10px;
+  background: var(--primary);
+  opacity: 0.75;
+}
+
+.gantt-milestone-marker {
+  position: absolute;
+  top: 34px;
+  z-index: 2;
+  width: 13px;
+  height: 13px;
+  transform: translate(-50%, -50%);
+  cursor: pointer;
+}
+
+.gantt-marker-dot {
+  display: block;
+  width: 12px;
+  height: 12px;
+  border: 2px solid var(--surface);
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px currentColor;
+}
+
+.gantt-milestone-marker.completed {
+  color: #10b981;
+}
+
+.gantt-milestone-marker.completed .gantt-marker-dot {
+  background: #10b981;
+}
+
+.gantt-milestone-marker.in-progress {
+  color: #3b82f6;
+}
+
+.gantt-milestone-marker.in-progress .gantt-marker-dot {
+  background: #3b82f6;
+}
+
+.gantt-milestone-marker.upcoming {
+  color: #94a3b8;
+}
+
+.gantt-milestone-marker.upcoming .gantt-marker-dot {
+  background: #94a3b8;
+}
+
+.gantt-milestone-marker.overdue {
+  color: #ef4444;
+}
+
+.gantt-milestone-marker.overdue .gantt-marker-dot {
+  background: #ef4444;
+}
+
+.gantt-footer {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 10px;
+}
+
+@media (max-width: 650px) {
+  .milestone-gantt-section {
+    padding: 16px;
+  }
+
+  .milestone-gantt-heading {
+    flex-direction: column;
+  }
+
+  .gantt-footer {
+    flex-direction: column;
+  }
+}
+
+
+.gantt-milestone-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+}
+
+.gantt-milestone-list h4 {
+  margin: 0;
+  color: var(--text);
+  font-size: 14px;
+}
+
+.gantt-milestone-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px;
+  background: var(--background);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.gantt-milestone-item > div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.gantt-milestone-item strong {
+  color: var(--text);
+  font-size: 12px;
+}
+
+.gantt-milestone-item > div span {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+@media (max-width: 600px) {
+  .gantt-milestone-item {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
